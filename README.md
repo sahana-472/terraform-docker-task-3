@@ -28,9 +28,9 @@ VS Code -> Terraform -> Docker Provider -> Docker Container
 4. Configured the Docker provider.
 5. Downloaded the Nginx Docker image.
 6. Created an Nginx Docker container.
-7. Mapped container port 80 to local port 8080.
+7. Mapped container port 80 to local port 8081.
 8. Verified the container using docker ps.
-9. Accessed the Nginx website using localhost:8080.
+9. Accessed the Nginx website using localhost:8081.
 10. Checked Terraform state.
 11. Destroyed the infrastructure using terraform destroy.
 
@@ -50,7 +50,7 @@ VS Code -> Terraform -> Docker Provider -> Docker Container
 Successfully provisioned a local Nginx Docker
 container using Terraform.
 
-Website URL: http://localhost:8080
+Website URL: http://localhost:8081
 
 ## Screenshots
 
